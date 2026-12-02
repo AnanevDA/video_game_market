@@ -1,1 +1,1 @@
-# video_game_market
+# Рынок видеоигр
